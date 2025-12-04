@@ -1,0 +1,22 @@
+[
+  {"name": "John Doe", "email": "", "phone": "555-123-4567"},
+  {"name": "Jane Smith", "email": "janesmith@x", "phone": "555-234-5678"},
+  {"name": "Bob Lee", "email": "bob.lee@example.com", "phone": "555-345-6789"},
+  {"name": "Alice Wong", "email": "alice.wong@example", "phone": "555-345-6789"},
+  {"name": "Chris O'Neil", "email": "coneil@", "phone": "555-456-7890"},
+  {"name": "Emily Stone", "email": "emily.stone@example.com", "phone": "555-567-8901"},
+  {"name": "Mike Brown", "email": "mike.brown@example.com", "phone": "555-678-9012"},
+  {"name": "Sara King", "email": "sara.king@domain", "phone": "555-789-0123"},
+  {"name": "Tom Black", "email": "tom.black@example.com", "phone": "555-890-1234"},
+  {"name": "Linda White", "email": "linda.white@example.com", "phone": ""},
+  {"name": "Gary Miles", "email": "gary.miles@example.com", "phone": "555-901-2345"},
+  {"name": "Nina Patel", "email": "nina.patel@x", "phone": "555-012-3456"},
+  {"name": "Oscar Reed", "email": "oscar.reed@example.com", "phone": "555-123-456"},
+  {"name": "Priya Singh", "email": "priya.singh@example.com", "phone": "555-234-5678"},
+  {"name": "Zoe Chen", "email": "zoe.chen@domain", "phone": "555-345-6789"},
+  {"name": "Evan Lee", "email": "evan.lee@example.com", "phone": "555-456-7890"},
+  {"name": "Mona Ray", "email": "monaray@", "phone": "555-567-8901"},
+  {"name": "Rick Fox", "email": "rick.fox@example", "phone": "555-678-9012"},
+  {"name": "Uma Das", "email": "uma.das@example.com", "phone": ""},
+  {"name": "Vikram Rao", "email": "vikram.rao@example.com", "phone": "555-789-0123"}
+]

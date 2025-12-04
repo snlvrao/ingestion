@@ -1,0 +1,28 @@
+# config/sources.yml
+
+database:
+  type: postgres
+  host: localhost
+  port: 5432
+  name: office_db
+  user: postgres
+  password: 1234
+
+schemas:
+  - schema_name: hr
+    tables:
+    - table_name: employees
+      file_name: employees.csv
+      file_type: csv
+      file_path: data/employees.csv
+      columns:
+        - name: name
+          type: str
+          required: true
+        - name: email
+          type: str
+          pattern: '^.+@.+\..+$'
+          required: true
+        - name: phone
+          type: str
+          pattern: '^\d{3}-\d{3}-\d{4}$'

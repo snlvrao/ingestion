@@ -1,0 +1,16 @@
+env.bak/
+venv.bak/
+# Python cache
+__pycache__/
+
+# Virtual environment
+.venv/
+
+# Build and egg-info
+src/ingestion.egg-info/
+
+# VS Code settings
+.vscode/
+
+# Logs
+logs/

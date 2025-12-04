@@ -1,0 +1,5 @@
+PyYAML
+ijson
+requests
+pandas
+psycopg[binary]
